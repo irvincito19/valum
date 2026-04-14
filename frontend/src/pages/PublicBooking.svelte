@@ -48,7 +48,7 @@
       alert("Por favor, ingresa tu nombre para continuar.");
       return;
     }
-    const phone = "5219511872103";
+    const phone = "5219511561301";
     const dateFormatted = dayjs(selectedDate).format('dddd D [de] MMMM');
     const time = selectedSlot || "[seleccionar horario]";
     const message = `Hola, soy ${patientName}. Me gustaría agendar una cita para el ${dateFormatted} a las ${time}. ¿Está disponible?`;
