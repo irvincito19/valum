@@ -61,27 +61,27 @@
   };
 </script>
 
-<div class="min-h-screen bg-[#012B33] text-white selection:bg-dent-kelly/30">
+<div class="min-h-screen bg-slate-50 text-slate-900 selection:bg-dent-kelly/30">
   <!-- Header / Hero Section -->
-  <div class="relative overflow-hidden bg-black/20 border-b border-white/5 pt-12 pb-8 px-6">
+  <div class="relative overflow-hidden bg-white border-b border-slate-200 pt-12 pb-8 px-6 shadow-sm">
     <div class="max-w-2xl mx-auto text-center space-y-4">
       <div class="inline-flex items-center space-x-2 bg-dent-kelly/10 px-4 py-2 rounded-2xl border border-dent-kelly/20 mb-4 animate-in fade-in zoom-in">
         <div class="w-2 h-2 rounded-full bg-dent-kelly animate-pulse"></div>
         <span class="text-[10px] font-black uppercase tracking-[0.2em] text-dent-kelly">Consulta de Disponibilidad</span>
       </div>
-      <h1 class="text-5xl font-black uppercase tracking-tighter leading-none italic animate-in slide-in-from-top-4 duration-500">Clínica VALUM</h1>
-      <p class="text-[#ADC9CD] text-sm font-medium italic opacity-80 decoration-dent-kelly decoration-2">Selecciona una fecha para visualizar los horarios libres.</p>
+      <h1 class="text-5xl font-black uppercase tracking-tighter leading-none italic animate-in slide-in-from-top-4 duration-500 text-slate-800">Clínica VALUM</h1>
+      <p class="text-slate-500 text-sm font-medium italic opacity-80 decoration-dent-kelly decoration-2">Selecciona una fecha para visualizar los horarios libres.</p>
     </div>
   </div>
 
   <div class="max-w-xl mx-auto p-6 -mt-4">
     <!-- Date Navigation Card -->
-    <div class="bg-[#013B44] rounded-[2.5rem] p-6 shadow-2xl border border-white/10 mb-8 animate-in slide-in-from-bottom-8 duration-700">
+    <div class="bg-white rounded-[2.5rem] p-6 shadow-xl border border-slate-200 mb-8 animate-in slide-in-from-bottom-8 duration-700">
       <div class="flex items-center justify-between mb-8">
         <button 
           onclick={prevDay} 
           disabled={dayjs(selectedDate).isSame(dayjs(), 'day')}
-          class="p-4 hover:bg-white/5 rounded-2xl transition-all disabled:opacity-20 disabled:cursor-not-allowed group"
+          class="p-4 hover:bg-slate-50 text-slate-500 hover:text-slate-800 rounded-2xl transition-all disabled:opacity-20 disabled:cursor-not-allowed group"
           aria-label="Día anterior"
         >
           <ChevronLeft size={24} class="group-hover:-translate-x-1 transition-transform" />
@@ -96,10 +96,10 @@
             id="public-date-picker"
           />
           <label for="public-date-picker" class="cursor-pointer group">
-            <span class="block text-[10px] font-black uppercase tracking-[0.3em] text-[#ADC9CD] mb-1 group-hover:text-dent-kelly transition-colors">
+            <span class="block text-[10px] font-black uppercase tracking-[0.3em] text-slate-400 mb-1 group-hover:text-dent-kelly transition-colors">
               {dayjs(selectedDate).format('YYYY')}
             </span>
-            <span class="block text-xl font-black capitalize tracking-tight group-hover:scale-110 transition-transform">
+            <span class="block text-xl font-black capitalize tracking-tight text-slate-800 group-hover:scale-110 transition-transform">
               {formatDisplayDate(selectedDate)}
             </span>
           </label>
@@ -107,7 +107,7 @@
 
         <button 
           onclick={nextDay} 
-          class="p-4 hover:bg-white/5 rounded-2xl transition-all group"
+          class="p-4 hover:bg-slate-50 text-slate-500 hover:text-slate-800 rounded-2xl transition-all group"
           aria-label="Siguiente día"
         >
           <ChevronRight size={24} class="group-hover:translate-x-1 transition-transform" />
@@ -122,10 +122,10 @@
             <p class="text-[10px] font-black uppercase tracking-widest text-dent-kelly animate-pulse">Consultando Agenda...</p>
           </div>
         {:else if slots.length === 0}
-          <div class="flex flex-col items-center justify-center py-20 text-center opacity-40 animate-in fade-in">
-            <Calendar size={64} class="mb-4 text-[#ADC9CD]" />
-            <p class="font-black uppercase tracking-tighter text-lg">Sin horarios disponibles</p>
-            <p class="text-xs italic">Prueba con otra fecha o contáctanos directamente.</p>
+          <div class="flex flex-col items-center justify-center py-20 text-center animate-in fade-in">
+            <Calendar size={64} class="mb-4 text-slate-300" />
+            <p class="font-black uppercase tracking-tighter text-lg text-slate-400">Sin horarios disponibles</p>
+            <p class="text-xs italic text-slate-400">Prueba con otra fecha o contáctanos directamente.</p>
           </div>
         {:else}
           <div class="grid grid-cols-3 sm:grid-cols-4 gap-3 animate-in fade-in duration-500">
@@ -138,8 +138,8 @@
                   {slot.available 
                     ? (selectedSlot === slot.time 
                         ? 'bg-dent-kelly border-dent-kelly text-white shadow-xl shadow-dent-kelly/40 scale-105 z-10' 
-                        : 'bg-white/5 border-white/10 hover:border-dent-kelly hover:bg-dent-kelly/10 text-white') 
-                    : 'bg-black/20 border-white/5 opacity-30 grayscale cursor-not-allowed'}"
+                        : 'bg-white border-slate-200 hover:border-dent-kelly hover:bg-dent-kelly/5 text-slate-700') 
+                    : 'bg-slate-50 border-slate-100 text-slate-400 opacity-50 grayscale cursor-not-allowed'}"
               >
                 <div class="text-sm font-black">
                   {slot.time}
@@ -158,34 +158,34 @@
 
     <!-- Contact Info -->
     <div class="space-y-6 animate-in slide-in-from-bottom-12 duration-1000">
-        <div class="p-8 bg-[#014D67] rounded-[2.5rem] border border-dent-kelly/30 shadow-xl overflow-hidden relative">
-            <div class="absolute top-0 right-0 p-8 opacity-10">
+        <div class="p-8 bg-white rounded-[2.5rem] border border-slate-200 shadow-xl overflow-hidden relative">
+            <div class="absolute top-0 right-0 p-8 text-dent-kelly/5">
                 <Phone size={120} />
             </div>
             
-            <h3 class="text-lg font-black uppercase tracking-tight mb-4 flex items-center space-x-2">
+            <h3 class="text-lg font-black uppercase tracking-tight mb-4 flex items-center space-x-2 text-slate-800">
                 <CheckCircle2 size={24} class="text-dent-kelly" />
                 <span>¿Encontraste un espacio?</span>
             </h3>
-            <p class="text-sm text-[#ADC9CD] font-medium leading-relaxed mb-6">
+            <p class="text-sm text-slate-500 font-medium leading-relaxed mb-6 relative">
                 Para apartar tu lugar, ingresa tu nombre y envíanos un mensaje por WhatsApp mencionando el horario de tu interés.
             </p>
             
-            <div class="space-y-4">
+            <div class="space-y-4 relative z-10">
                 <div>
-                    <label for="p-name" class="block text-[10px] font-black uppercase tracking-widest text-[#ADC9CD] mb-2 px-1">Tu Nombre Completo</label>
+                    <label for="p-name" class="block text-[10px] font-black uppercase tracking-widest text-slate-500 mb-2 px-1">Tu Nombre Completo</label>
                     <input 
                         id="p-name"
                         type="text" 
                         bind:value={patientName}
                         placeholder="Escribe tu nombre aquí..."
-                        class="w-full bg-black/20 border border-white/10 rounded-2xl p-4 text-white text-sm focus:border-dent-kelly focus:ring-1 focus:ring-dent-kelly transition-all placeholder:text-white/20"
+                        class="w-full bg-slate-50 border border-slate-200 rounded-2xl p-4 text-slate-900 text-sm focus:border-dent-kelly focus:ring-1 focus:ring-dent-kelly transition-all placeholder:text-slate-400"
                     />
                 </div>
 
                 <button 
                     onclick={sendWhatsApp}
-                    class="w-full py-4 bg-dent-kelly hover:bg-white hover:text-dent-forest text-white rounded-2xl font-black uppercase tracking-widest text-xs transition-all shadow-lg shadow-dent-kelly/20 flex items-center justify-center space-x-3"
+                    class="w-full py-4 bg-dent-kelly hover:bg-dent-forest text-white rounded-2xl font-black uppercase tracking-widest text-xs transition-all shadow-lg shadow-dent-kelly/20 flex items-center justify-center space-x-3"
                 >
                     <Phone size={16} />
                     <span>Contactar vía WhatsApp</span>
@@ -193,12 +193,12 @@
             </div>
         </div>
 
-        <div class="flex items-center justify-center space-x-6 text-[#ADC9CD] opacity-60">
+        <div class="flex items-center justify-center space-x-6 text-slate-400">
             <div class="flex items-center space-x-2">
                 <MapPin size={14} />
                 <span class="text-[10px] font-bold uppercase tracking-widest">Sucursal Centro</span>
             </div>
-            <div class="w-1 h-1 bg-white/20 rounded-full"></div>
+            <div class="w-1 h-1 bg-slate-300 rounded-full"></div>
             <div class="flex items-center space-x-2">
                 <Clock size={14} />
                 <span class="text-[10px] font-bold uppercase tracking-widest">9:00 - 18:00</span>
@@ -207,7 +207,7 @@
     </div>
   </div>
 
-  <footer class="py-12 text-center opacity-30">
+  <footer class="py-12 text-center text-slate-400">
     <p class="text-[10px] font-black uppercase tracking-[0.4em]">© 2026 Clínica VALUM</p>
   </footer>
 </div>
@@ -216,6 +216,6 @@
   @reference "../app.css";
   
   :global(body) {
-    background-color: #012B33;
+    background-color: #f8fafc;
   }
 </style>
