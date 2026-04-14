@@ -188,7 +188,7 @@
   <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
     <div>
       <h1 class="text-4xl font-black text-white uppercase tracking-tighter">Cronograma de Citas</h1>
-      <p class="text-[#ADC9CD] font-medium italic">Organiza la agenda clínica de Dental Lorey con precisión.</p>
+      <p class="text-[#ADC9CD] font-medium italic">Organiza la agenda clínica de Clínica VALUM con precisión.</p>
     </div>
 
     <button onclick={() => openModal()} class="btn-primary flex items-center space-x-2">

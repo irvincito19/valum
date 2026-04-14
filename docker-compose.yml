@@ -3,7 +3,7 @@ services:
     build:
       context: ./backend
     ports:
-      - "3010:3010"
+      - "3012:3012"
     volumes:
       - ./backend/data:/app/data
 
@@ -15,9 +15,9 @@ services:
     build:
       context: ./frontend
       args:
-        - VITE_API_URL=http://localhost:3010/api
+        - VITE_API_URL=https://valum.irisvisual.com/api
     ports:
-      - "3011:3011"
+      - "3013:3013"
     depends_on:
       - backend
     restart: always

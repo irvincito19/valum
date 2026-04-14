@@ -13,7 +13,7 @@ COPY . .
 RUN mkdir -p /app/data && chmod 777 /app/data
 
 
-EXPOSE 3010
+EXPOSE 3012
 
-CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "3010"]
+CMD ["uvicorn", "app.main:app", "--host", "0.0.0.0", "--port", "3012"]
 

@@ -25,44 +25,44 @@
   }
 </script>
 
-<div class="min-h-screen flex items-center justify-center px-4 bg-[#012B33]">
-  <div class="max-w-md w-full bg-[#013B44] rounded-3xl shadow-2xl p-8 border border-[#00ACB1]/20">
+<div class="min-h-screen flex items-center justify-center px-4 bg-dent-forest">
+  <div class="max-w-md w-full bg-white rounded-3xl shadow-2xl p-8 border border-dent-gray-light">
     <div class="text-center mb-8">
-      <div class="bg-[#00ACB1]/20 w-24 h-24 rounded-3xl flex items-center justify-center mx-auto mb-6 p-3 shadow-inner border border-[#00ACB1]/40">
-        <img src="/logo.png" alt="Dental Lorey Logo" class="w-full h-full object-contain rounded-2xl bg-white p-1.5 shadow-sm" />
+      <div class="bg-dent-kelly/10 w-24 h-24 rounded-3xl flex items-center justify-center mx-auto mb-6 p-3 shadow-inner border border-dent-kelly/20">
+        <img src="/logo.png" alt="VALUM Logo" class="w-full h-full object-contain rounded-2xl bg-white p-1.5 shadow-sm" />
       </div>
-      <h1 class="text-3xl font-black text-white uppercase tracking-tighter">Dental Lorey</h1>
-      <p class="text-[#ADC9CD] mt-2 font-medium italic">Odontología Integral</p>
+      <h1 class="text-3xl font-black text-gray-900 uppercase tracking-tighter">VALUM</h1>
+      <p class="text-dent-gray-dark mt-2 font-medium italic">Odontología Integral</p>
     </div>
 
 
     <form on:submit|preventDefault={handleLogin} class="space-y-6">
       <div>
-        <label for="username" class="block text-sm font-medium text-[#ADC9CD] mb-1">Usuario</label>
+        <label for="username" class="block text-sm font-medium text-dent-gray-dark mb-1">Usuario</label>
         <input
           id="username"
           type="text"
           bind:value={username}
           required
-          class="input-field bg-black/20 border-[#00ACB1]/20 text-white placeholder-[#ADC9CD]"
+          class="input-field"
           placeholder="nombre_usuario"
         />
       </div>
 
       <div>
-        <label for="password" class="block text-sm font-medium text-[#ADC9CD] mb-1">Contraseña</label>
+        <label for="password" class="block text-sm font-medium text-dent-gray-dark mb-1">Contraseña</label>
         <input
           id="password"
           type="password"
           bind:value={password}
           required
-          class="input-field bg-black/20 border-[#00ACB1]/20 text-white placeholder-[#ADC9CD]"
+          class="input-field"
           placeholder="••••••••"
         />
       </div>
 
       {#if error}
-        <div class="bg-red-900/50 text-red-300 p-3 rounded-xl text-sm border border-red-800/50">
+        <div class="bg-red-50 text-red-600 p-3 rounded-xl text-sm border border-red-200">
           {error}
         </div>
       {/if}
@@ -80,8 +80,8 @@
       </button>
     </form>
     
-    <div class="mt-6 pt-6 border-t border-[#00ACB1]/20 text-center text-xs text-[#ADC9CD] italic">
-      &copy; 2026 LoReyDent - Gestión Dental Profesional
+    <div class="mt-6 pt-6 border-t border-dent-gray-light text-center text-xs text-dent-gray-dark italic">
+      &copy; 2026 VALUM - Gestión Dental Profesional
     </div>
   </div>
 </div>

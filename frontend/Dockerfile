@@ -9,7 +9,7 @@ RUN npm install
 COPY . .
 
 # Pasamos la URL del backend como argumento de construcción
-ARG VITE_API_URL=http://localhost:3010/api
+ARG VITE_API_URL=http://localhost:3012/api
 ENV VITE_API_URL=$VITE_API_URL
 
 RUN npm run build
@@ -20,7 +20,7 @@ FROM nginx:stable-alpine AS production-stage
 COPY --from=build-stage /app/dist /usr/share/nginx/html
 # Configuración personalizada de Nginx para SPA (opcional pero recomendada)
 RUN echo 'server { \
-    listen 3011; \
+    listen 3013; \
     location / { \
         root /usr/share/nginx/html; \
         index index.html; \
@@ -28,6 +28,6 @@ RUN echo 'server { \
     } \
 }' > /etc/nginx/conf.d/default.conf
 
-EXPOSE 3011
+EXPOSE 3013
 
 CMD ["nginx", "-g", "daemon off;"]

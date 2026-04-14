@@ -36,10 +36,10 @@
   }
 </script>
 
-<main class="min-h-screen bg-[#012B33] flex flex-col">
+<main class="min-h-screen bg-dent-forest flex flex-col">
   {#if $auth.loading}
     <div class="flex-1 flex items-center justify-center">
-      <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-dent-blue"></div>
+      <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-dent-kelly"></div>
     </div>
   {:else}
     {#if $auth.authenticated}
@@ -57,7 +57,7 @@
 
 <style>
   :global(body) {
-    background-color: #012B33;
+    background-color: #ffffff;
   }
 </style>
 

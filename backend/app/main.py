@@ -8,8 +8,8 @@ from . import models
 models.Base.metadata.create_all(bind=engine)
 
 app = FastAPI(
-    title="LoReyDent API",
-    description="Sistema de Gestión Dental - API Backend",
+    title="VALUM API",
+    description="Sistema de Gestión Dental Clínica VALUM - API Backend",
     version="1.0.0"
 )
 
@@ -31,4 +31,4 @@ app.include_router(availability.router, prefix="/api")
 
 @app.get("/")
 async def root():
-    return {"message": "Bienvenido a la API de LoReyDent"}
+    return {"message": "Bienvenido a la API de VALUM - Clínica Dental"}

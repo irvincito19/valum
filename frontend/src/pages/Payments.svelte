@@ -77,7 +77,7 @@
   <div class="flex flex-col md:flex-row md:items-center justify-between gap-4">
     <div>
       <h1 class="text-3xl font-black text-white uppercase tracking-tight">Control de Pagos</h1>
-      <p class="text-[#ADC9CD] font-medium italic">Historial financiero y registro de ingresos de Dental Lorey.</p>
+      <p class="text-[#ADC9CD] font-medium italic">Historial financiero y registro de ingresos de Clínica VALUM.</p>
     </div>
 
     <button on:click={openModal} class="btn-primary flex items-center space-x-2">

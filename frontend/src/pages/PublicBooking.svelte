@@ -69,7 +69,7 @@
         <div class="w-2 h-2 rounded-full bg-dent-kelly animate-pulse"></div>
         <span class="text-[10px] font-black uppercase tracking-[0.2em] text-dent-kelly">Consulta de Disponibilidad</span>
       </div>
-      <h1 class="text-5xl font-black uppercase tracking-tighter leading-none italic animate-in slide-in-from-top-4 duration-500">Dental Lorey</h1>
+      <h1 class="text-5xl font-black uppercase tracking-tighter leading-none italic animate-in slide-in-from-top-4 duration-500">Clínica VALUM</h1>
       <p class="text-[#ADC9CD] text-sm font-medium italic opacity-80 decoration-dent-kelly decoration-2">Selecciona una fecha para visualizar los horarios libres.</p>
     </div>
   </div>
@@ -208,7 +208,7 @@
   </div>
 
   <footer class="py-12 text-center opacity-30">
-    <p class="text-[10px] font-black uppercase tracking-[0.4em]">© 2026 Dental Lorey</p>
+    <p class="text-[10px] font-black uppercase tracking-[0.4em]">© 2026 Clínica VALUM</p>
   </footer>
 </div>
 

@@ -85,7 +85,7 @@
 
     <div>
       <h1 class="text-4xl font-black text-white uppercase tracking-tighter">Gestión de Pacientes</h1>
-      <p class="text-[#ADC9CD] font-medium italic">Base de datos centralizada de Dental Lorey.</p>
+      <p class="text-[#ADC9CD] font-medium italic">Base de datos centralizada de Clínica VALUM.</p>
     </div>
     <button on:click={() => openModal()} class="btn-primary flex items-center space-x-2 bg-[#00ACB1] hover:bg-[#015D67] text-white">
       <Plus size={20} />

@@ -9,18 +9,23 @@ def seed():
         # Verificar si ya existe el usuario
         admin = db.query(User).filter(User.username == "admin").first()
         if admin:
-            print("El usuario admin ya existe.")
-            return
+            # Actualizar contraseña y datos aunque ya exista (evita credenciales inválidas por DB previa)
+            admin.hashed_password = get_password_hash("admin123")
+            admin.email = "admin@valum.com"
+            admin.full_name = "Administrador VALUM"
+            db.commit()
+            print("Usuario admin ya existía. Contraseña y datos actualizados correctamente.")
+        else:
+            new_user = User(
+                username="admin",
+                email="admin@valum.com",
+                full_name="Administrador VALUM",
+                hashed_password=get_password_hash("admin123")
+            )
+            db.add(new_user)
+            db.commit()
+            print("Usuario admin creado exitosamente.")
 
-        new_user = User(
-            username="admin",
-            email="admin@loreydent.com",
-            full_name="Administrador LoReyDent",
-            hashed_password=get_password_hash("admin123")
-        )
-        db.add(new_user)
-        db.commit()
-        print("Usuario admin creado exitosamente.")
         print("Usuario: admin")
         print("Contraseña: admin123")
     except Exception as e:

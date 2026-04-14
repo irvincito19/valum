@@ -1,9 +1,9 @@
 #!/bin/bash
 
-# --- Script de Despliegue Automático para LoReyDent ---
+# --- Script de Despliegue Automático para VALUM ---
 # Este script optimiza el proceso de actualización en el servidor VPS.
 
-echo "🚀 Iniciando proceso de despliegue..."
+echo "¡VAMOS VALUM! Iniciando proceso de despliegue..."
 
 # 1. Asegurar que estamos en el directorio correcto
 # CD_PATH=$(dirname "$0")
@@ -14,28 +14,31 @@ echo "🚀 Iniciando proceso de despliegue..."
 # git pull origin main
 
 # 3. Detener contenedores actuales para liberar RAM
-echo "⏹️ Deteniendo contenedores para liberar recursos..."
+echo "¡VAMOS VALUM! Deteniendo contenedores para liberar recursos..."
 docker compose down
 
 # 4. Construir e iniciar en segundo plano
-echo "🛠️ Construyendo y levantando servicios..."
+echo "¡VAMOS VALUM! Construyendo y levantando servicios..."
 docker compose up --build -d
 
 # 5. Limpiar imágenes huérfanas o antiguas para ahorrar espacio (Crucial en VPS de 2GB)
-echo "🧹 Limpiando imágenes antiguas y caché..."
+echo "¡VAMOS VALUM! Limpiando imágenes antiguas y caché..."
 docker image prune -f
 
 # 6. Esperar a que el backend esté listo
-echo "⏳ Esperando a que el backend inicie..."
+echo "¡VAMOS VALUM! Esperando a que el backend inicie..."
 sleep 5
 
 # 7. Ejecutar semilla si es necesario (Opcional, descomentar si se desea resetear)
-# echo "🌱 Ejecutando base de datos inicial..."
-# docker compose exec backend python seed.py
+echo "¡VAMOS VALUM! Ejecutando base de datos inicial..."
+docker compose exec backend python seed.py
 
 # 8. Verificar estado de los contenedores
-echo "✅ Estado de los servicios:"
+echo "¡VAMOS VALUM! Estado de los servicios:"
 docker compose ps
 
-echo "🎉 ¡Despliegue completado con éxito!"
-echo "Accede a: https://loreycontrol.irisvisual.com"
+echo "¡VAMOS VALUM! ¡Despliegue completado con éxito!"
+echo "Accede a: https://valum.irisvisual.com"
+echo "Backend: http://localhost:3012"
+echo "Frontend: http://localhost:3013"
+echo "Usuario: admin / Contraseña: admin123"

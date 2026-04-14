@@ -1,6 +1,6 @@
-# 🦷 LoReyDent: Sistema de Gestión Dental Profesional
+# 🦷 VALUM: Sistema de Gestión Dental Profesional
 
-**LoReyDent** es una solución integral diseñada para clínicas dentales que buscan modernizar su gestión operativa, desde la atención al paciente hasta el control financiero y el agendado automático.
+**VALUM** es una solución integral diseñada para clínicas dentales que buscan modernizar su gestión operativa, desde la atención al paciente hasta el control financiero y el agendado automático.
 
 ---
 
@@ -38,7 +38,7 @@ En el panel de control de tu instancia de Lightsail, abre los siguientes puertos
 - `22 (SSH)`
 
 ### 3️⃣ Instalación y Configuración del Proyecto
-Clona el repositorio en tu servidor (ej. en `/home/ubuntu/loreydent`) y prepara las variables de entorno:
+Clona el repositorio en tu servidor (ej. en `/home/ubuntu/valum`) y prepara las variables de entorno:
 
 ```bash
 # Crear archivo de variables de entorno
@@ -82,13 +82,13 @@ docker compose exec backend python seed.py
 Caddy se encargará del SSL automático (HTTPS) y de dirigir el tráfico a los contenedores correctos. Edita tu `/etc/caddy/Caddyfile`:
 
 ```caddy
-loreycontrol.irisvisual.com {
-    # Apuntar al Frontend de LoReyDent (Puerto 3011)
-    reverse_proxy localhost:3011
+valum.irisvisual.com {
+    # Apuntar al Frontend de VALUM (Puerto 3013)
+    reverse_proxy localhost:3013
 
-    # Redirigir peticiones de API al Backend (Puerto 3010)
+    # Redirigir peticiones de API al Backend (Puerto 3012)
     handle /api/* {
-        reverse_proxy localhost:3010
+        reverse_proxy localhost:3012
     }
 
     # Optimización y Seguridad
@@ -110,8 +110,8 @@ sudo systemctl reload caddy
 ---
 
 ## 📊 Mantenimiento y Backups
-- **Base de Datos**: Se encuentra en `backend/data/loreydent.db`. Se recomienda hacer copias de seguridad de este archivo semanalmente.
+- **Base de Datos**: Se encuentra en `backend/data/valum.db`. Se recomienda hacer copias de seguridad de este archivo semanalmente.
 - **Logs**: Puedes ver los logs del sistema con `docker compose logs -f`.
 
 ---
-© 2026 **LoReyDent** - Desarrollado para gestión odontológica de alto rendimiento.
+© 2026 **VALUM** - Desarrollado para gestión odontológica de alto rendimiento.
